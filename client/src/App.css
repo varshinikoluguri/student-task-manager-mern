@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f3f4f8;
+  color: #252b40;
+}
+
+.app {
+  max-width: 750px;
+  margin: 70px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+h1 {
+  color: #5145cd;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.app > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #5145cd;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #5145cd;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #4035aa;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 21px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: #f7f7fc;
+  border-radius: 9px;
+}
+
+.task span {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.task button {
+  background: #e74c3c;
+  flex-shrink: 0;
+}
+
+.task button:hover {
+  background: #c0392b;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 20px;
+    padding: 22px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+}
