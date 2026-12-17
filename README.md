@@ -139,7 +139,7 @@ Activity 5: Project Review and Testing
 - Summarised the CRUD operations.
 - Requested a potential-issues review and a manual testing checklist.
 
-Evidence: Screenshots of all five Code0 activities are available in the "Code0_Screenshots" folder in this repository.
+Evidence: Screenshots of all five Code0 activities are available in the "Code0_screenshots" folder in this repository.
 
 Application Screenshots / Demo
 
